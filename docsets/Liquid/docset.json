@@ -1,0 +1,10 @@
+{
+    "name": "Liquid",
+    "version": "5.13.0",
+    "archive": "Liquid.tgz",
+    "author": {
+        "name": "Chris Fletcher",
+        "link": "https://github.com/mrchrisfletcher"
+    },
+    "aliases": ["Liquid Template Language", "Shopify Liquid"]
+}
